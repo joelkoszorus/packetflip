@@ -19,7 +19,7 @@
     "hooks:install": "git config core.hooksPath .githooks"
   },
   "dependencies": {
-    "@fontsource/atkinson-hyperlegible": "5.3.0",
+    "@fontsource/atkinson-hyperlegible": "5.3.1",
     "preact": "11.2.0",
     "three": "0.187.0"
   },
